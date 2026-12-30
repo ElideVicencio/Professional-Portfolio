@@ -1,0 +1,5 @@
+.md-header, .md-tabs { background-color: #172d49; }
+.md-typeset h1 { color: #172d49; font-weight: 700; }
+.md-typeset h2 { color: #205b63; font-weight: 600; }
+.md-typeset a { color: #17666c; }
+.md-typeset .md-button--primary { background-color: #205b63; border-color: #205b63; color: white; }
