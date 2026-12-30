@@ -1,0 +1,38 @@
+site_name: Elide Vicencio Ayala | Portafolio profesional
+site_url: https://elidevicencio.github.io/Professional-Portfolio/
+site_description: Documentación de software, APIs y análisis funcional
+site_author: Elide Vicencio Ayala
+theme:
+  name: material
+  language: es
+  palette:
+    primary: indigo
+    accent: teal
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+plugins:
+  - search:
+      lang: es
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - Inicio: index.md
+  - Perfil: perfil.md
+  - Reserva360:
+      - Caso de estudio: reserva360.md
+      - Documentación API: muestras/api.md
+      - Análisis funcional: muestras/funcional.md
+      - Trazabilidad y pruebas: muestras/trazabilidad.md
+      - Modelo de datos: muestras/datos.md
+      - Gestión documental: muestras/gestion.md
